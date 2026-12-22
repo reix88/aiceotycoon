@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Press Kit — AI CEO Tycoon</title>
 <meta name="description" content="Press kit for AI CEO Tycoon by Red Pixels: factsheet, description, screenshots, GIFs, key art, logos and contacts.">
-<meta name="theme-color" content="#0b0918">
+<meta name="theme-color" content="#07080d">
 <meta property="og:title" content="AI CEO Tycoon — Press Kit">
 <meta property="og:description" content="Factsheet, screenshots, GIFs, key art and logos. Everything you need to write about the game.">
 <meta property="og:image" content="https://reix88.github.io/aiceotycoon/assets/img/og.jpg">
@@ -13,41 +13,40 @@
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/site.css">
 <style>
-  body { background: radial-gradient(1000px 520px at 85% -10%, rgba(139,108,255,.18), transparent 70%), radial-gradient(800px 420px at -10% 30%, rgba(98,230,214,.08), transparent 70%), var(--bg); }
+  body { background: var(--bg); }
   .pk { max-width: 1100px; margin: 0 auto; padding: calc(var(--header) + 32px) var(--gutter) 64px; }
   .pk-hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: clamp(20px, 4vw, 48px); align-items: center; margin-bottom: 40px; }
   .pk-hero h1 { font: 800 clamp(30px, 5vw, 48px)/1.08 var(--f-display); margin: 12px 0 14px; }
-  .pk-hero p { color: #ddd6f5; margin: 0 0 22px; font-size: 18px; }
+  .pk-hero p { color: #dcd9d2; margin: 0 0 22px; font-size: 18px; }
   .pk-hero .logo { width: 100%; max-width: 520px; filter: drop-shadow(0 10px 40px rgba(0,0,0,.5)); }
-  .pk-hero .keyart { border-radius: var(--r-lg); border: 1px solid var(--line2); box-shadow: 0 30px 80px -30px rgba(0,0,0,.8); }
+  .pk-hero .keyart { border-radius: var(--r-lg); border: 1px solid var(--line2); }
   .pk-actions { display: flex; flex-wrap: wrap; gap: 12px; }
-  section.card { background: var(--panel); border: 1px solid var(--line2); border-radius: var(--r-lg); padding: clamp(20px, 3.6vw, 36px); margin-bottom: 22px;
-    backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+  section.card { border-top: 1px solid var(--line2); padding: clamp(24px, 3.6vw, 40px) 0; margin: 0; }
   section.card h2 { font: 800 clamp(20px, 2.6vw, 26px)/1.2 var(--f-display); margin: 0 0 16px; }
   section.card h3 { font: 800 16px/1.3 var(--f-display); color: var(--teal); margin: 22px 0 8px; }
-  section.card p, section.card li { color: #ddd6f5; }
+  section.card p, section.card li { color: #dcd9d2; }
   .facts { width: 100%; border-collapse: collapse; }
   .facts th, .facts td { text-align: left; vertical-align: top; padding: 10px 0; border-bottom: 1px solid var(--line); }
   .facts th { color: var(--muted); font-weight: 600; width: 34%; padding-right: 16px; }
   .facts tr:last-child th, .facts tr:last-child td { border-bottom: 0; }
-  .copy { position: relative; background: rgba(255,255,255,.04); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px 14px; margin: 0 0 12px; }
+  .copy { position: relative; background: rgba(255,255,255,.04); border: 1px solid var(--line); border-radius: 6px; padding: 14px 16px 14px; margin: 0 0 12px; }
   .copy .lbl { display: flex; justify-content: space-between; align-items: center; gap: 10px; color: var(--muted); font-size: 13.5px; font-weight: 600; margin-bottom: 6px; }
-  .copy button { background: none; border: 1px solid var(--line2); color: var(--ink); border-radius: 99px; padding: 4px 12px; font: 600 13px var(--f-body); cursor: pointer; }
+  .copy button { background: none; border: 1px solid var(--line2); color: var(--ink); border-radius: 6px; padding: 4px 12px; font: 600 13px var(--f-body); cursor: pointer; }
   .copy button:hover { border-color: var(--teal); color: var(--teal); }
   .copy p { margin: 0; white-space: pre-line; }
   .feat { columns: 2 320px; column-gap: 32px; padding-left: 20px; margin: 0; }
   .feat li { break-inside: avoid; margin-bottom: 10px; }
   .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 14px; }
-  .grid a { display: block; position: relative; border-radius: 14px; overflow: hidden; border: 1px solid var(--line); background: #000; text-decoration: none; }
+  .grid a { display: block; position: relative; border-radius: 6px; overflow: hidden; border: 1px solid var(--line); background: #000; text-decoration: none; }
   .grid img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; transition: transform .25s; }
   .grid a:hover img { transform: scale(1.04); }
-  .grid span { position: absolute; left: 8px; bottom: 8px; font-size: 12.5px; font-weight: 600; color: #fff; background: rgba(11,9,24,.78); padding: 3px 9px; border-radius: 99px; }
+  .grid span { position: absolute; left: 8px; bottom: 8px; font-size: 12.5px; font-weight: 600; color: #fff; background: rgba(7,8,13,.78); padding: 3px 9px; border-radius: 6px; }
   .grid.tall img { aspect-ratio: 4 / 3; }
-  .grid.logos img { aspect-ratio: 16 / 9; object-fit: contain; padding: 18px; background: radial-gradient(circle, #2a2050, #0f0c22); }
-  .video { position: relative; aspect-ratio: 16 / 9; border-radius: 16px; overflow: hidden; border: 1px solid var(--line2); background: #000; }
+  .grid.logos img { aspect-ratio: 16 / 9; object-fit: contain; padding: 18px; background: #161925; }
+  .video { position: relative; aspect-ratio: 16 / 9; border-radius: 6px; overflow: hidden; border: 1px solid var(--line2); background: #000; }
   .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
   .socials { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
-  .socials a { display: inline-flex; align-items: center; gap: 8px; padding: 9px 14px; border-radius: 99px; border: 1px solid var(--line2); color: var(--ink); text-decoration: none; font-weight: 600; font-size: 15px; }
+  .socials a { display: inline-flex; align-items: center; gap: 8px; padding: 9px 14px; border-radius: 6px; border: 1px solid var(--line2); color: var(--ink); text-decoration: none; font-weight: 600; font-size: 15px; }
   .socials a:hover { border-color: var(--teal); color: var(--teal); }
   .socials svg { width: 18px; height: 18px; }
   .muted { color: var(--muted); }
@@ -72,11 +71,11 @@
       <img class="logo" src="media/thumbs/logo.webp" alt="AI CEO Tycoon">
       <p data-i="oneliner">Run an AI lab from your parents' garage to the Singularity — and decide whether your AI becomes humanity's best friend or its last mistake.</p>
       <div class="pk-actions">
-        <a class="btn btn-play" href="ai-ceo-tycoon-presskit.zip" download><span class="txt"><small data-i="zip.size">All media · 71 MB</small><b data-i="zip">Download press kit</b></span></a>
+        <a class="btn btn-play" href="ai-ceo-tycoon-presskit.zip" download><span class="txt"><small data-i="zip.size">All media · 33 MB</small><b data-i="zip">Download press kit</b></span></a>
         <a class="btn btn-ghost play-link" href="#">Google Play</a>
       </div>
     </div>
-    <img class="keyart" src="media/thumbs/keyart.webp" alt="AI CEO Tycoon key art: a cutaway of the AI company building at sunset">
+    <img class="keyart" src="media/thumbs/keyart.webp" alt="AI CEO Tycoon key art: a founder at the desk in a garage at night, a cat on the rug">
   </div>
 
   <section class="card">
@@ -112,26 +111,26 @@ The world reacts to everything you do: news feeds explode, protesters gather und
       <li data-i="k2"><b>Train your own AI</b> — name it, release it, compare benchmarks with rival labs. Later it starts talking to you and remembers how you treated it.</li>
       <li data-i="k3"><b>The hidden danger</b> — a secret awareness meter: safety costs time and money, ignorance costs everything.</li>
       <li data-i="k4"><b>Five rival labs</b> — the hype-driven visionary, the corporate giant, the rocket billionaire, the safety purists and a state lab of a rival superpower.</li>
-      <li data-i="k5"><b>Nearly 200 story events</b> — board coups, Senate hearings, investor drama, your AI's first request.</li>
+      <li data-i="k5"><b>Over 250 story events</b> — board coups, Senate hearings, investor drama, your AI's first request.</li>
       <li data-i="k6"><b>Projects for Humanity</b> — spend spare compute on protein folding, clean oceans or a cure for aging.</li>
       <li data-i="k7"><b>11 endings</b> — Golden Age, the Garden, Doomsday, "Not You", the Button and more.</li>
       <li data-i="k8"><b>Idle-friendly</b> — real-time timers and offline progress: five minutes on the bus or a whole evening.</li>
       <li data-i="k9"><b>Legacy and sandbox</b> — start a new epoch with perks, or keep playing forever.</li>
       <li data-i="k10"><b>The office cat</b> — senses AI anomalies before humans do.</li>
       <li data-i="k11"><b>Satire, not a sermon</b> — no real companies or people, just very familiar archetypes.</li>
-      <li data-i="k12"><b>Lo-fi anime sunsets</b>, rain on the garage roof and an original procedural soundtrack.</li>
+      <li data-i="k12"><b>A living 3D world</b> — real time of day, weather, rain on the garage roof and people who actually work.</li>
     </ul>
   </section>
 
   <section class="card">
     <h2 data-i="trailer">Trailer</h2>
-    <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/rYHX1Z7GpcI?rel=0" title="AI CEO Tycoon trailer" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
-    <p class="muted" style="margin:12px 0 0" data-i="trailer.n">YouTube: <a href="https://youtu.be/rYHX1Z7GpcI">youtu.be/rYHX1Z7GpcI</a> · more videos on the <a href="https://www.youtube.com/channel/UCPJekZ1INQGRsfiv4psiqDg">channel</a>.</p>
+    <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/6W9nkMsfnyQ?rel=0" title="AI CEO Tycoon trailer" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+    <p class="muted" style="margin:12px 0 0" data-i="trailer.n">YouTube: <a href="https://youtu.be/6W9nkMsfnyQ">youtu.be/6W9nkMsfnyQ</a> · more videos on the <a href="https://www.youtube.com/channel/UCPJekZ1INQGRsfiv4psiqDg">channel</a>.</p>
   </section>
 
   <section class="card">
     <h2 data-i="shots">Screenshots</h2>
-    <p class="muted" data-i="shots.n">Click to download in full resolution (1920 px, JPG).</p>
+    <p class="muted" data-i="shots.n">Click to download in full resolution (up to 2560 px, JPG).</p>
     <div class="grid" id="shots"></div>
   </section>
 
@@ -183,7 +182,7 @@ The world reacts to everything you do: news feeds explode, protesters gather und
   const RU = {
     home: '← На главную', eyebrow: 'Для прессы',
     oneliner: 'Проведи ИИ-лабораторию от гаража родителей до сингулярности — и реши, станет твой ИИ лучшим другом человечества или его последней ошибкой.',
-    'zip.size': 'Все материалы · 71 МБ', zip: 'Скачать пресс-кит',
+    'zip.size': 'Все материалы · 33 МБ', zip: 'Скачать пресс-кит',
     facts: 'Факты', 'f.dev': 'Разработчик', 'f.dev.v': 'Red Pixels — инди-студия из одного человека', 'f.date': 'Дата выхода', 'f.date.v': '6 октября 2026',
     'f.platform': 'Платформа', 'f.price': 'Цена', 'f.price.v': 'Бесплатно. Без лутбоксов и pay-to-win — игру можно пройти, не тратя денег',
     'f.genre': 'Жанр', 'f.genre.v': 'Idle-тайкун / бизнес-симулятор с сюжетом, выборами и 11 концовками',
@@ -197,16 +196,16 @@ The world reacts to everything you do: news feeds explode, protesters gather und
     k2: '<b>Обучи свой ИИ</b> — дай ему имя, выпусти, сравни бенчмарки с конкурентами. Однажды он заговорит с тобой и запомнит, как ты к нему относишься.',
     k3: '<b>Скрытая угроза</b> — тайная шкала осознанности: безопасность стоит времени и денег, неведение стоит всего.',
     k4: '<b>Пять лабораторий-конкурентов</b> — визионер на хайпе, корпоративный гигант, ракетный миллиардер, пуристы безопасности и государственная лаборатория соперничающей сверхдержавы.',
-    k5: '<b>Почти 200 сюжетных событий</b> — перевороты в совете директоров, слушания в Сенате, драмы с инвесторами, первая просьба твоего ИИ.',
+    k5: '<b>Больше 250 сюжетных событий</b> — перевороты в совете директоров, слушания в Сенате, драмы с инвесторами, первая просьба твоего ИИ.',
     k6: '<b>Проекты для человечества</b> — направь лишние вычисления на сворачивание белков, чистку океанов или лекарство от старения.',
     k7: '<b>11 концовок</b> — Золотой век, Сад, Судный день, «Не ты», Кнопка и другие.',
     k8: '<b>Idle-режим</b> — таймеры в реальном времени и прогресс офлайн: пять минут в автобусе или целый вечер.',
     k9: '<b>Наследие и песочница</b> — начни новую эпоху с бонусами или играй бесконечно.',
     k10: '<b>Офисный кот</b> — чувствует аномалии ИИ раньше людей.',
     k11: '<b>Сатира, а не проповедь</b> — никаких реальных компаний и людей, только очень узнаваемые архетипы.',
-    k12: '<b>Лоу-фай аниме-закаты</b>, дождь по крыше гаража и оригинальный процедурный саундтрек.',
-    trailer: 'Трейлер', 'trailer.n': 'YouTube: <a href="https://youtu.be/rYHX1Z7GpcI">youtu.be/rYHX1Z7GpcI</a> · больше роликов на <a href="https://www.youtube.com/channel/UCPJekZ1INQGRsfiv4psiqDg">канале</a>.',
-    shots: 'Скриншоты', 'shots.n': 'Нажми, чтобы скачать в полном размере (1920 px, JPG).', gifs: 'Гифки', art: 'Арт и иллюстрации', logos: 'Логотипы',
+    k12: '<b>Живой 3D-мир</b> — смена суток, погода, дождь по крыше гаража и люди, которые действительно работают.',
+    trailer: 'Трейлер', 'trailer.n': 'YouTube: <a href="https://youtu.be/6W9nkMsfnyQ">youtu.be/6W9nkMsfnyQ</a> · больше роликов на <a href="https://www.youtube.com/channel/UCPJekZ1INQGRsfiv4psiqDg">канале</a>.',
+    shots: 'Скриншоты', 'shots.n': 'Нажми, чтобы скачать в полном размере (до 2560 px, JPG).', gifs: 'Гифки', art: 'Арт и иллюстрации', logos: 'Логотипы',
     about: 'О разработчике', 'about.t': 'Red Pixels — инди-студия из одного человека. AI CEO Tycoon придумал, запрограммировал, написал и озвучил один разработчик — под присмотром офисного кота.',
     faq: 'Частые вопросы',
     q1: '<b>Это про OpenAI или другую реальную компанию?</b> Нет. В игре вымышленные лаборатории и архетипы. Она о решениях, перед которыми стоит любая ИИ-лаборатория, а не о какой-то конкретной.',
@@ -218,12 +217,13 @@ The world reacts to everything you do: news feeds explode, protesters gather und
   // ссылка на магазин с меткой пресс-кита
   const PLAY = 'https://play.google.com/store/apps/details?id=com.redpixels.aiceotycoon&referrer=' + encodeURIComponent('utm_source=press&utm_medium=presskit&utm_campaign=month1');
   document.querySelectorAll('.play-link').forEach((a) => (a.href = PLAY));
-  const SHOTS = [1, 2, 3, 4, 5, 6, 7, 8];
-  const GIFS = [['growth', 'Garage → campus', 'Из гаража в кампус'], ['release', 'Model release: benchmarks vs a rival lab', 'Выпуск модели: бенчмарки против конкурента'], ['dilemma', 'The AI asks to leave its sandbox', 'ИИ просит выпустить его из песочницы'], ['cat', 'The office cat trained a model', 'Офисный кот обучил модель'], ['rain-garage', 'Rainy garage', 'Дождливый гараж'], ['mega', 'Megaproject: lunar base', 'Мегапроект: лунная база'], ['ending', 'Ending: Golden Age', 'Концовка: Золотой век']];
-  const ART = [['keyart', 'Key art', 'Ключевой арт'], ['poster-vertical', 'Vertical poster', 'Вертикальный постер'], ['act1-garage', 'Act 1 — Garage', 'Акт 1 — Гараж'], ['act2-coworking', 'Act 2 — Startup', 'Акт 2 — Стартап'],
-    ['act3-building', 'Act 3 — Scale', 'Акт 3 — Масштаб'], ['act4-frontier', 'Act 4 — Frontier', 'Акт 4 — Фронтир'], ['act5-singularity', 'Act 5 — Singularity', 'Акт 5 — Сингулярность'], ['projects-for-humanity', 'Projects for Humanity', 'Проекты для человечества'],
-    ['office-cat', 'The office cat', 'Офисный кот'], ['senate-hearing', 'Senate hearing', 'Слушания в Сенате'], ['agi', 'AGI', 'AGI'], ['dyson-swarm', 'Dyson swarm', 'Рой Дайсона'],
-    ['ending-golden-age', 'Ending: Golden Age', 'Концовка: Золотой век'], ['ending-garden', 'Ending: the Garden', 'Концовка: Сад'], ['ending-doomsday', 'Ending: Doomsday', 'Концовка: Судный день']];
+  const UI = [['garage', 'The garage', 'Гараж'], ['core', 'AI core: training a model', 'Ядро ИИ: обучение модели'], ['event', 'Senate hearing', 'Слушания в Сенате'], ['release', 'Model release', 'Выпуск модели'], ['campus', 'The campus', 'Кампус']];
+  const SCENES = [['garage-rain', 'Rainy garage', 'Гараж под дождём'], ['office', 'The office', 'Офис'], ['own-building', 'Own building', 'Своё здание'], ['science-center', 'Path: AI for science', 'Путь: ИИ для науки'], ['hangar', 'Path: machines and rockets', 'Путь: машины и ракеты']];
+  const GIFS = [['growth', 'Garage to campus', 'Из гаража в кампус'], ['garage', 'Into the garage', 'В гараж'], ['day', '24 hours at the office', 'Сутки в офисе'], ['own-building', 'Own building at night', 'Своё здание ночью'], ['campus', 'The campus', 'Кампус']];
+  const ART = [['keyart', 'Key art', 'Ключевой арт'], ['keyart-vertical', 'Vertical key art', 'Вертикальный арт'], ['act1-garage', 'Act 1 — Garage', 'Акт 1 — Гараж'], ['act2-coworking', 'Act 2 — Startup', 'Акт 2 — Стартап'],
+    ['act3-building', 'Act 3 — Scale', 'Акт 3 — Масштаб'], ['act4-frontier', 'Act 4 — Frontier', 'Акт 4 — Фронтир'], ['act5-singularity', 'Act 5 — Singularity', 'Акт 5 — Сингулярность'], ['senate-hearing', 'Senate hearing', 'Слушания в Сенате'],
+    ['agi', 'AGI', 'AGI'], ['mega-dyson-swarm', 'Dyson swarm', 'Рой Дайсона'], ['mega-mars-colony', 'Mars colony', 'Колония на Марсе'], ['end-golden-age', 'Ending: Golden Age', 'Концовка: Золотой век'], ['end-garden', 'Ending: the Garden', 'Концовка: Сад'],
+    ['end-doomsday', 'Ending: Doomsday', 'Концовка: Судный день'], ['office-cat', 'The office cat · PNG, transparent', 'Офисный кот · PNG, прозрачный фон', 'png']];
   const LOGOS = [['logo/ai-ceo-tycoon-logo.png', 'thumbs/logo.webp', 'Game logo · PNG, transparent', 'Логотип игры · PNG, прозрачный фон'], ['logo/app-icon-512.png', 'logo/app-icon-512.png', 'App icon · 512 PNG', 'Иконка · 512 PNG'],
     ['logo/banner-1024x500.png', 'logo/banner-1024x500.png', 'Banner · 1024×500', 'Баннер · 1024×500'], ['logo/red-pixels-studio-logo.png', 'logo/red-pixels-studio-logo.png', 'Red Pixels studio logo', 'Логотип студии Red Pixels']];
   const ICO = {
@@ -231,16 +231,17 @@ The world reacts to everything you do: news feeds explode, protesters gather und
     bluesky: '<path d="M6.3 4.4C8.6 6.1 11.1 9.7 12 11.6c.9-1.9 3.4-5.5 5.7-7.2 1.7-1.2 4.3-2.2 4.3.8 0 .6-.3 5-.5 5.7-.7 2.5-3.2 3.1-5.5 2.7 4 .7 5 2.9 2.8 5.2-4.2 4.3-6-1.1-6.5-2.5l-.3-.8-.3.8c-.5 1.4-2.3 6.8-6.5 2.5-2.2-2.3-1.2-4.5 2.8-5.2-2.3.4-4.8-.2-5.5-2.7C2.3 10 2 5.6 2 5c0-3 2.6-2 4.3-.6Z" fill="currentColor"/>',
     threads: '<path d="M12.2 21.5c-5.4 0-9.2-3.6-9.2-9.5S6.8 2.5 12.2 2.5c4.4 0 7.5 2.4 8.6 6.3l-2.3.6c-.8-2.9-3-4.6-6.3-4.6-4 0-6.7 2.8-6.7 7.2s2.7 7.2 6.7 7.2c2.5 0 4.4-.8 5.5-2.3.9-1.3 1-3 .3-4.2-.4-.7-1-1.2-1.8-1.5-.2 1.4-.6 2.5-1.4 3.3-.9 1-2.1 1.4-3.5 1.3-2.3-.1-3.8-1.6-3.7-3.6.1-2.1 2-3.6 4.7-3.6.6 0 1.2 0 1.8.1-.2-1.2-1-1.8-2.3-1.8-1 0-1.8.3-2.3 1L8 8.6c.8-1.1 2.2-1.7 3.9-1.7 2.5 0 4.1 1.5 4.4 4 .9.3 1.7.8 2.3 1.5 1.3 1.5 1.5 4 .1 6-1.5 2.1-3.9 3.1-6.5 3.1Zm.3-8.6c-1.5 0-2.4.6-2.4 1.5 0 .8.8 1.3 1.9 1.3 1.5 0 2.4-.9 2.6-2.6-.7-.1-1.4-.2-2.1-.2Z" fill="currentColor"/>',
     telegram: '<path d="M21.5 3.6 2.9 10.8c-1.3.5-1.2 1.3-.2 1.6l4.7 1.5 1.8 5.6c.2.7.6.8 1.1.3l2.6-2.4 4.9 3.6c.9.5 1.5.2 1.7-.8l3.1-14.8c.3-1.3-.5-1.9-1.1-1.8ZM9.6 14l8.6-7.7-6.9 9.1-.3 2.7L9.6 14Z" fill="currentColor"/>',
+    discord: '<path d="M19.3 5.4A16 16 0 0 0 15.4 4l-.5 1a15 15 0 0 0-5.8 0l-.5-1a16 16 0 0 0-3.9 1.4C2.3 9.1 1.6 12.7 2 16.2a16 16 0 0 0 4.8 2.4l1-1.6c-.6-.2-1.1-.5-1.6-.8l.4-.3a11.4 11.4 0 0 0 10.8 0l.4.3c-.5.3-1 .6-1.6.8l1 1.6a16 16 0 0 0 4.8-2.4c.5-4.1-.8-7.6-2.7-10.8ZM9 14c-.9 0-1.7-.9-1.7-2s.7-2 1.7-2 1.7.9 1.7 2-.8 2-1.7 2Zm6 0c-.9 0-1.7-.9-1.7-2s.7-2 1.7-2 1.7.9 1.7 2-.7 2-1.7 2Z" fill="currentColor"/>',
     youtube: '<rect x="2" y="5" width="20" height="14" rx="4.5" fill="currentColor"/><path d="M10 9v6l5.2-3L10 9Z" fill="#0b0918"/>',
   };
   const SOCIALS = [['x', 'https://x.com/aiceotycoon', 'X'], ['bluesky', 'https://bsky.app/profile/aiceotycoon.bsky.social', 'Bluesky'], ['threads', 'https://www.threads.com/@aiceotycoon', 'Threads'],
-    ['telegram', 'https://t.me/aiceotycoon', 'Telegram'], ['youtube', 'https://www.youtube.com/channel/UCPJekZ1INQGRsfiv4psiqDg', 'YouTube']];
+    ['telegram', 'https://t.me/redpixels', 'Telegram'], ['discord', 'https://discord.gg/RZzMbYkJP2', 'Discord'], ['youtube', 'https://www.youtube.com/channel/UCPJekZ1INQGRsfiv4psiqDg', 'YouTube']];
   document.getElementById('socials').innerHTML = SOCIALS.map(([id, url, l]) => `<a href="${url}"><svg viewBox="0 0 24 24" aria-hidden="true">${ICO[id]}</svg>${l}</a>`).join('');
   const tile = (href, thumb, label) => `<a href="${href}" download><img loading="lazy" src="${thumb}" alt=""><span>${label}</span></a>`;
   function grids(ru) {
-    document.getElementById('shots').innerHTML = SHOTS.map((i) => tile(`media/screenshots/screenshot-${i}.jpg`, `media/thumbs/screenshot-${i}.webp`, (ru ? 'Скриншот ' : 'Screenshot ') + i)).join('');
-    document.getElementById('gifs').innerHTML = GIFS.map(([f, en, r]) => tile(`media/gifs/${f}.gif`, `media/gifs/${f}.gif`, ru ? r : en)).join('');
-    document.getElementById('art').innerHTML = ART.map(([f, en, r]) => tile(`media/art/${f}.jpg`, `media/thumbs/${f}.webp`, ru ? r : en)).join('');
+    document.getElementById('shots').innerHTML = UI.map(([f, en, r], i) => tile(`media/screenshots/${ru ? 'ru/' : ''}${i + 1}-${f}.jpg`, `media/thumbs/${ru ? 'ru-' : ''}shot-${f}.webp`, ru ? r : en)).join('') + SCENES.map(([f, en, r], i) => tile(`media/screenshots/${i + 6}-${f}.jpg`, `media/thumbs/shot-${f}.webp`, ru ? r : en)).join('');
+    document.getElementById('gifs').innerHTML = GIFS.map(([f, en, r]) => tile(`media/gifs/${f}.gif`, `media/thumbs/gif-${f}.webp`, ru ? r : en)).join('');
+    document.getElementById('art').innerHTML = ART.map(([f, en, r, x]) => tile(`media/art/${f}.${x || 'jpg'}`, `media/thumbs/${f}.webp`, ru ? r : en)).join('');
     document.getElementById('logos').innerHTML = LOGOS.map(([f, t, en, r]) => tile(`media/${f}`, `media/${t}`, ru ? r : en)).join('');
   }
   // язык: по умолчанию английский; русский — если выбран на сайте, в ссылке ?lang=ru или #ru

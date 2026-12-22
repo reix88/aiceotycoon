@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>I got “The Garden” — AI CEO Tycoon quiz</title>
 <meta name="description" content="AI gently manages people. Everyone is happy. No one is free. Which of 11 endings would you get?">
-<meta name="theme-color" content="#0b0918">
+<meta name="theme-color" content="#07080d">
 <meta property="og:type" content="website">
 <meta property="og:title" content="I got “The Garden”. Which AI ending would you get?">
 <meta property="og:description" content="AI gently manages people. Everyone is happy. No one is free. 9 dilemmas, 1 minute — AI CEO Tycoon quiz.">
@@ -16,12 +16,12 @@
 <link rel="icon" type="image/png" href="../../../assets/img/icon-64.png">
 <link rel="stylesheet" href="../../../assets/site.css">
 <style>
-  body { min-height: 100vh; background: radial-gradient(900px 520px at 85% -5%, rgba(139,108,255,.22), transparent 70%), radial-gradient(800px 480px at -5% 60%, rgba(255,122,184,.12), transparent 70%), var(--bg); }
+  body { min-height: 100vh; background: var(--bg); }
   .stage { max-width: 680px; margin: 0 auto; padding: calc(var(--header) + 28px) var(--gutter) 48px; }
-  .panel { background: var(--panel); border: 1px solid var(--line2); border-radius: var(--r-lg); padding: clamp(18px, 3.4vw, 30px); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
-  .cover { width: 100%; aspect-ratio: 1200 / 630; object-fit: cover; border-radius: calc(var(--r-lg) - 8px); display: block; }
+  .panel { background: var(--panel); --c: 22px; clip-path: polygon(var(--c) 0, 100% 0, 100% calc(100% - var(--c)), calc(100% - var(--c)) 100%, 0 100%, 0 var(--c)); padding: clamp(18px, 3.4vw, 30px); }
+  .cover { width: 100%; aspect-ratio: 1200 / 630; object-fit: cover; display: block; }
   .eyebrow { margin-top: 22px; }
-  h1 { font: 800 clamp(30px, 7.5vw, 48px)/1.08 var(--f-display); margin: 8px 0 10px; background: linear-gradient(92deg, var(--amber), #ff8a7a 45%, var(--pink)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  h1 { font: 800 clamp(30px, 7.5vw, 48px)/1.08 var(--f-display); margin: 8px 0 10px; color: var(--amber); }
   .d { font-weight: 600; font-size: 18px; margin: 0 0 12px; }
   .m { color: var(--muted); margin: 0 0 22px; }
   .acts { display: grid; gap: 10px; } .acts .btn { width: 100%; }
